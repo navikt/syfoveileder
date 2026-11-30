@@ -13,7 +13,7 @@ val logstashEncoderVersion = "9.0"
 val mockkVersion = "1.14.12"
 val nimbusJoseJwtVersion = "10.10"
 val micrometerRegistryVersion = "1.18.0"
-val microsoftGraphVersion = "6.72.0"
+val microsoftGraphVersion = "6.74.0"
 
 plugins {
     kotlin("jvm") version "2.4.21"
