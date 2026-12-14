@@ -11,7 +11,7 @@ val ktorVersion = "3.6.2"
 val logbackVersion = "1.6.8"
 val logstashEncoderVersion = "9.0"
 val mockkVersion = "1.14.13"
-val nimbusJoseJwtVersion = "10.11"
+val nimbusJoseJwtVersion = "10.11.1"
 val micrometerRegistryVersion = "1.18.0"
 val microsoftGraphVersion = "6.75.0"
 
