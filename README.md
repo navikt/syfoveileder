@@ -21,7 +21,7 @@ Syfoveileder henter ut aktive veiledere på oppgitt enhet fra Entra ID via Micro
 
 ### Requirements
 
-* JDK 21
+* JDK 25
 
 ### Lint (Ktlint)
 ##### Command line
